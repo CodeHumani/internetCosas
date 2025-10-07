@@ -1,0 +1,28 @@
+/*
+ * CONFIGURACIÓN IMPORTANTE PARA EL ESP32
+ * 
+ * Antes de subir el código al ESP32, asegúrate de:
+ * 
+ * 1. Cambiar la URL del servidor:
+ *    - Reemplaza "192.168.1.100" por la IP real de tu PC
+ *    - Para encontrar tu IP en Windows: ipconfig
+ *    - Para encontrar tu IP en Linux/Mac: ifconfig
+ * 
+ * 2. Configurar tu red WiFi:
+ *    - ssid = "tu_red_wifi"
+ *    - password = "tu_password_wifi"
+ * 
+ * 3. Configurar la API Key:
+ *    - Debe coincidir con la del archivo .env del servidor
+ * 
+ * 4. Verificar que el servidor esté corriendo:
+ *    - El servidor debe estar ejecutándose en puerto 3000
+ *    - Probar: http://tu_ip:3000 en el navegador
+ * 
+ * EJEMPLO DE CONFIGURACIÓN:
+ * 
+ * const char* ssid = "MiWiFi";
+ * const char* password = "MiPassword123";
+ * const char* serverURL = "http://192.168.1.105:3000/api/sensor/data";
+ * const char* apiKey = "mi_clave_super_secreta";
+ */
